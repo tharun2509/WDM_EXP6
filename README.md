@@ -73,5 +73,7 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
     print("The highest rank cosine score is:", highest_rank_score)
 
 ### Output:
+<img width="1240" height="735" alt="image" src="https://github.com/user-attachments/assets/419a5aec-0c86-4b71-b94b-657b4352651e" />
 
 ### Result:
+Thus, the program to perform link analysis and compute the Authority and Hub scores for each node using the HITS (Hyperlink-Induced Topic Search) algorithm has been successfully implemented and executed in Python, and the scores were visualized using a bar chart.
